@@ -1,0 +1,53 @@
+{
+  "menu": [
+    {
+      "menuHeader": "Dashboard"
+    },
+    {
+      "url": "/admin/dashboard",
+      "name": "Analytics",
+      "slug": "dashboard-analytics",
+      "icon": "mdi mdi-view-dashboard-outline"
+    },
+    {
+      "url": "/admin/calendar",
+      "name": "Calendar",
+      "icon": "mdi mdi-calendar-month-outline",
+      "slug": "admin-calendar"
+    },
+    {
+      "menuHeader": "Event Requests"
+    },
+    {
+      "url": "/admin/event-requests",
+      "name": "All Requests",
+      "slug": "event-requests-all",
+      "icon": "mdi mdi-clipboard-text-clock-outline"
+    },
+
+    {
+      "menuHeader": "Organizations"
+    },
+    {
+      "url": "/admin/organizations",
+      "name": "All Organizations",
+      "slug": "organizations-all",
+      "icon": "mdi mdi-account-multiple-outline"
+    },
+    {
+      "menuHeader": "User Management"
+    },
+    {
+      "url": "/admin/users",
+      "name": "All Users",
+      "slug": "users-all",
+      "icon": "mdi mdi-account-group-outline"
+    },
+    {
+      "url": "/admin/logs",
+      "name": "User Logs",
+      "slug": "user-logs",
+      "icon": "mdi mdi-file-document-outline"
+    }
+  ]
+}
